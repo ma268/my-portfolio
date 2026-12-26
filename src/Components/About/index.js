@@ -16,7 +16,7 @@ const About = () => {
       <div className="max-w-[60ch] mx-auto space-y-8 text-[16px] leading-[1.9] md:text-[17px] md:leading-[1.8] text-gray-600">
 
         <p>
-          I trained and worked as a pharmacist before moving into software
+          I trained as a pharmacist before moving into software
           engineering — a switch that left me with a habit of double-checking
           my own work that's followed me into every system I've built since.
           Over 10 years later, I'm a Software Engineering Team Lead at
