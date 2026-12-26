@@ -57,6 +57,9 @@ const Contact = () => {
       <form
         ref={form}
         onSubmit={sendEmail}
+        // WebMCP: agents can fill this in, but the visitor still presses send.
+        toolname="contact_michael_asaad"
+        tooldescription="Send Michael Asaad a message about connecting, collaborating or a project."
         className="flex flex-col gap-10 max-w-[60ch]"
       >
 
@@ -64,6 +67,7 @@ const Contact = () => {
           type="text"
           name="name"
           placeholder="Your name"
+          toolparamdescription="The sender's name"
           required
           className="border-b border-gray-300 pb-3 text-[16px] focus:outline-none focus:border-accent transition"
         />
@@ -72,6 +76,7 @@ const Contact = () => {
           type="email"
           name="email"
           placeholder="Your email"
+          toolparamdescription="The sender's email address, used for the reply"
           required
           className="border-b border-gray-300 pb-3 text-[16px] focus:outline-none focus:border-accent transition"
         />
@@ -80,6 +85,7 @@ const Contact = () => {
           name="message"
           rows="5"
           placeholder="Your message"
+          toolparamdescription="The message to send"
           required
           className="border-b border-gray-300 pb-3 text-[16px] resize-none focus:outline-none focus:border-accent transition"
         />

@@ -1,0 +1,26 @@
+# Add these rules to the .htaccess in the web root (public_html) on Hostinger.
+# Merge them with what is there: replacing the file could drop existing rules.
+# This file is not part of the build.
+
+# Serve the Markdown version of the home page when a client asks for it.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteRule ^(index\.html)?$ /index.md [L]
+</IfModule>
+
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
+
+<IfModule mod_headers.c>
+  <Files "index.html">
+    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header append Vary Accept
+  </Files>
+  # Never let the CDN cache Markdown, or it could serve it to browsers at "/".
+  <Files "index.md">
+    Header set Cache-Control "private, no-store"
+    Header unset Expires
+    Header append Vary Accept
+  </Files>
+</IfModule>

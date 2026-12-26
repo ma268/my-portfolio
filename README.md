@@ -23,4 +23,8 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
+After the bundle is built, `scripts/prerender.js` renders the page into `build/index.html` and writes a Markdown copy to `build/index.md`, so crawlers and AI agents can read the site without JavaScript.
+
+The server also needs the rules in `hosting/agent-rules.htaccess` merged into the `.htaccess` in the web root. When projects or links change, update `public/llms.txt` and `public/sitemap.xml` too.
+
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.

@@ -8,7 +8,7 @@ function Socials() {
 
       <div className="flex gap-8 text-gray-500 text-xl">
         <a
-          href="https://www.linkedin.com/in/michaelasaad/"
+          href="https://www.linkedin.com/in/michaelasaad/" aria-label="LinkedIn"
           target="_blank"
           rel="noreferrer"
           className="hover:text-accent transition"
@@ -17,7 +17,7 @@ function Socials() {
         </a>
 
         <a
-          href="https://github.com/ma268"
+          href="https://github.com/ma268" aria-label="GitHub"
           target="_blank"
           rel="noreferrer"
           className="hover:text-black transition"
@@ -26,7 +26,7 @@ function Socials() {
         </a>
 
         <a
-          href="https://michaelasaad.substack.com"
+          href="https://michaelasaad.substack.com" aria-label="Substack"
           target="_blank"
           rel="noreferrer"
           className="hover:text-black transition"
@@ -35,7 +35,7 @@ function Socials() {
         </a>
 
         <a
-          href="https://simplifyingcode.com/"
+          href="https://simplifyingcode.com/" aria-label="Simplifying Code blog"
           target="_blank"
           rel="noreferrer"
           className="hover:text-black transition"
@@ -44,7 +44,7 @@ function Socials() {
         </a>
 
         <a
-          href="https://www.instagram.com/simplifyingcode/"
+          href="https://www.instagram.com/simplifyingcode/" aria-label="Instagram"
           target="_blank"
           rel="noreferrer"
           className="hover:text-black transition"
@@ -53,7 +53,7 @@ function Socials() {
         </a>
 
         <a
-          href="https://www.youtube.com/channel/UCKMmJrwjDwGVACckoFE-D3g"
+          href="https://www.youtube.com/channel/UCKMmJrwjDwGVACckoFE-D3g" aria-label="YouTube"
           target="_blank"
           rel="noreferrer"
           className="hover:text-black transition"
