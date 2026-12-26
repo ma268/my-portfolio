@@ -12,10 +12,11 @@
       name="description"
       content="Michael Asaad — Software Engineering Team Lead & Product Builder. 10+ years building production systems in C#/.NET, React and Azure."
     />
-    <link rel="canonical" href="https://michaelasaad.com/" />
+    <link rel="canonical" href="https://www.michaelasaad.com/" />
+    <link rel="alternate" type="text/markdown" href="/index.md" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Michael Asaad" />
-    <meta property="og:url" content="https://michaelasaad.com/" />
+    <meta property="og:url" content="https://www.michaelasaad.com/" />
     <meta
       property="og:title"
       content="Michael Asaad | Software Engineering Team Lead & Product Builder"
@@ -24,7 +25,7 @@
       property="og:description"
       content="10+ years building production systems in C#/.NET, React and Azure. Currently building DinnerSorted, live on the App Store."
     />
-    <meta property="og:image" content="https://michaelasaad.com/og-image.jpg" />
+    <meta property="og:image" content="https://www.michaelasaad.com/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
@@ -40,20 +41,77 @@
       name="twitter:description"
       content="10+ years building production systems in C#/.NET, React and Azure. Currently building DinnerSorted, live on the App Store."
     />
-    <meta name="twitter:image" content="https://michaelasaad.com/og-image.jpg" />
+    <meta name="twitter:image" content="https://www.michaelasaad.com/og-image.jpg" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Michael Asaad",
-        "url": "https://michaelasaad.com",
-        "image": "https://michaelasaad.com/og-image.jpg",
-        "jobTitle": "Software Engineering Team Lead & Product Builder",
-        "worksFor": { "@type": "Organization", "name": "TAINA Technology" },
-        "sameAs": [
-          "https://www.linkedin.com/in/michaelasaad/",
-          "https://github.com/ma268",
-          "https://michaelasaad.substack.com"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://www.michaelasaad.com/#website",
+            "url": "https://www.michaelasaad.com/",
+            "name": "Michael Asaad",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://www.michaelasaad.com/#person"
+            }
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://www.michaelasaad.com/#webpage",
+            "url": "https://www.michaelasaad.com/",
+            "name": "Michael Asaad | Software Engineering Team Lead & Product Builder",
+            "isPartOf": {
+              "@id": "https://www.michaelasaad.com/#website"
+            },
+            "mainEntity": {
+              "@id": "https://www.michaelasaad.com/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.michaelasaad.com/#person",
+            "name": "Michael Asaad",
+            "url": "https://www.michaelasaad.com/",
+            "image": "https://www.michaelasaad.com/og-image.jpg",
+            "jobTitle": "Software Engineering Team Lead & Product Builder",
+            "worksFor": {
+              "@type": "Organization",
+              "name": "TAINA Technology"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "contactType": "General enquiries",
+              "url": "https://www.michaelasaad.com/#contact"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/michaelasaad/",
+              "https://github.com/ma268",
+              "https://michaelasaad.substack.com",
+              "https://simplifyingcode.com/",
+              "https://www.youtube.com/channel/UCKMmJrwjDwGVACckoFE-D3g"
+            ]
+          },
+          {
+            "@type": "MobileApplication",
+            "name": "DinnerSorted",
+            "description": "Recipe keeper and weekly meal planner for iPhone.",
+            "operatingSystem": "iOS",
+            "applicationCategory": "LifestyleApplication",
+            "url": "https://apps.apple.com/gb/app/recipe-keeper-dinnersorted/id6769073249",
+            "author": {
+              "@id": "https://www.michaelasaad.com/#person"
+            }
+          },
+          {
+            "@type": "BlogPosting",
+            "headline": "I can't quit my job to build. So I build after bedtime.",
+            "datePublished": "2026-10-20",
+            "url": "https://michaelasaad.substack.com/p/i-cant-quit-my-job-to-build-so-i",
+            "author": {
+              "@id": "https://www.michaelasaad.com/#person"
+            }
+          }
         ]
       }
     </script>
@@ -74,7 +132,6 @@
     <title>Michael Asaad | Software Engineering Team Lead & Product Builder</title>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
     <div id="root"></div>
     <!--
       This HTML file is a template.

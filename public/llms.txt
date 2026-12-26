@@ -1,0 +1,27 @@
+# Michael Asaad
+
+> Software Engineering Team Lead at TAINA Technology and independent product builder. 10+ years building production systems in C#/.NET, React and Azure. Currently building DinnerSorted, live on the App Store.
+
+## Site
+
+- [Home page in Markdown](https://www.michaelasaad.com/index.md): work, writing, background and skills on one page
+- [About](https://www.michaelasaad.com/#about): background and current products
+- [Contact](https://www.michaelasaad.com/#contact): contact form
+- [Privacy and terms](https://www.michaelasaad.com/legal/): how this site handles data
+
+## Products and projects
+
+- [DinnerSorted](https://apps.apple.com/gb/app/recipe-keeper-dinnersorted/id6769073249): recipe keeper and weekly meal planner for iPhone
+- [ViableIdeas](https://viableideas.com): idea validation with weighted scorecards
+- [Coptic Synod Decrees Platform](https://www.michaelasaad.com/synodDecreesProject/): English-language publishing platform for the Decrees of the Holy Synod
+- [Crown Court PTPH Stage Dates](https://apps.apple.com/gb/app/crown-court-ptph-stage-dates/id1534947020): stage date calculator for legal professionals
+
+## Writing and profiles
+
+- [Substack](https://michaelasaad.substack.com): building software products after work, in public
+- [LinkedIn](https://www.linkedin.com/in/michaelasaad/)
+- [GitHub](https://github.com/ma268)
+
+## Optional
+
+- [The Wrinkle Clinics](https://www.michaelasaad.com/thewrinkleclinics/): archived 2018 client website

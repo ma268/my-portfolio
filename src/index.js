@@ -5,11 +5,15 @@ import App from "./App";
 import "./analytics";
 import reportWebVitals from "./reportWebVitals";
 
-ReactDOM.render(
+const root = document.getElementById("root");
+// Production HTML is prerendered by scripts/prerender.js; the dev server's isn't.
+const render = root.hasChildNodes() ? ReactDOM.hydrate : ReactDOM.render;
+
+render(
   <React.StrictMode>
     <App />
   </React.StrictMode>,
-  document.getElementById("root")
+  root
 );
 
 reportWebVitals();

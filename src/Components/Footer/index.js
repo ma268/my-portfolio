@@ -11,6 +11,21 @@ const Footer = () => {
 
         <Socials />
 
+        <div className="flex gap-6 text-sm text-gray-500">
+          <a href="#about" className="hover:text-black transition">
+            About
+          </a>
+          <a href="#contact" className="hover:text-black transition">
+            Contact
+          </a>
+          <a href="/legal/#privacy" className="hover:text-black transition">
+            Privacy
+          </a>
+          <a href="/legal/#terms" className="hover:text-black transition">
+            Terms
+          </a>
+        </div>
+
         <p className="text-sm text-gray-500">
           © {new Date().getFullYear()} Michael Asaad
         </p>
